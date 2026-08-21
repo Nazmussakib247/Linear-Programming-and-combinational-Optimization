@@ -1,51 +1,45 @@
 # Linear Programming and Combinatorial Optimization
 
-This repository contains a folder-wise, human-readable laboratory course for **Linear Programming (LP)** and **Combinatorial Optimization**. The files are intentionally small and self-contained so that each concept can be studied, modified, and executed independently.
+This repository is a notebook-based laboratory course for **Linear Programming**, **Combinatorial Optimization**, **Network Optimization**, and their connection to **Artificial Intelligence and Machine Learning**. Every lab is stored as a numbered `.ipynb` file with explanation, runnable code, sample output, and a practice prompt.
 
 ## Course roadmap
 
-| Order | Folder | Topics covered |
+| Order | Folder | Main topics |
 |---:|---|---|
-| 1 | `linear_programming/` | Mathematical modeling, product-mix decisions, simplex pivoting, and primal-dual values |
-| 2 | `integer_programming/` | Integer decisions, continuous relaxation, and integrality gap |
-| 3 | `combinatorial_optimization/` | Fractional knapsack, 0-1 knapsack, greedy set cover, and assignment |
-| 4 | `network_optimization/` | Graph representation, BFS, shortest path, minimum spanning tree, and maximum flow |
+| 1 | `linear_programming/` | Product-mix modeling, simplex pivoting, and primal-dual values |
+| 2 | `integer_programming/` | Continuous relaxation, integer decisions, and integrality gap |
+| 3 | `combinatorial_optimization/` | Knapsack, set cover, and assignment |
+| 4 | `network_optimization/` | BFS, shortest path, minimum spanning tree, and maximum flow |
+| 5 | `ai_optimization/` | Gradient descent, linear regression, K-means, and neural-network training |
 
-## File naming system
+## Notebook naming system
 
-The example naming pattern is used consistently throughout the course folders: `00_`, `01_`, `02_`, and so on. The number indicates the recommended learning order, while the rest of the filename describes the lab objective. For example, `linear_programming/02_primal_dual_values.py` is the third LP lab and focuses on primal-dual comparison.
+Every notebook follows the same course-wide pattern: `00_`, `01_`, `02_`, and so on. The number represents the recommended learning order inside that folder, while the remaining filename explains the lab objective. For example, `ai_optimization/01_kmeans_clustering_objective.ipynb` is the second AI optimization lab and focuses on the clustering objective.
 
-## Folder contents
+## AI-related labs
 
-### `linear_programming/`
+The AI module explains that model training is also an optimization process. The gradient-descent notebook minimizes mean squared error for linear regression. The K-means notebook makes the within-cluster distance objective visible. The neural-network notebook implements forward propagation, backpropagation, and gradient descent from scratch with NumPy. These labs deliberately avoid hiding the mathematics behind a high-level framework.
 
-The labs begin with a product-mix model, then introduce a simplex tableau pivot, and finally compare a primal problem with its dual. The examples emphasize decision variables, constraints, objective functions, feasibility, and optimality.
+## How to use the notebooks
 
-### `integer_programming/`
+Open any `.ipynb` file in Jupyter Notebook, JupyterLab, Google Colab, or VS Code. Run the cells from top to bottom, inspect the output, and then change the sample inputs or hyperparameters. The current notebooks use Python's standard library, NumPy, and Matplotlib.
 
-The integer-programming lab compares a continuous relaxation with an integral solution. This highlights why a fractional answer may not be usable when decisions represent whole projects, machines, vehicles, or people.
-
-### `combinatorial_optimization/`
-
-This folder contains discrete optimization examples: fractional knapsack, exact 0-1 knapsack using dynamic programming, greedy set cover, and one-to-one assignment.
-
-### `network_optimization/`
-
-Network-oriented labs cover adjacency-list representation with BFS, Dijkstra shortest path, Kruskal minimum spanning tree, and Edmonds-Karp maximum flow.
-
-## How to run a lab
-
-The current labs use only the Python standard library. From the repository root, run for example:
+For example:
 
 ```bash
-python3 linear_programming/00_model_a_product_mix.py
-python3 integer_programming/00_continuous_relaxation_vs_integer.py
-python3 combinatorial_optimization/03_assignment_problem.py
-python3 network_optimization/03_max_flow.py
+jupyter notebook
 ```
 
-Every file includes comments, descriptive function names, sample data, and a runnable `main` block. The intended workflow is to read the model, change the sample input, run it again, and compare the result with the optimization objective.
+Then open a notebook such as:
+
+```text
+ai_optimization/00_gradient_descent_linear_regression.ipynb
+```
+
+## Learning style
+
+Each notebook is intentionally self-contained. Markdown cells explain the idea, code cells implement it step by step, and the final practice cell suggests a small experiment. The aim is to understand the model, constraints, objective function, algorithm, and result—not merely to run a black-box solver.
 
 ## Planned extensions
 
-The structure is ready for further course labs on transportation and transshipment, branch and bound, cutting planes, matching, scheduling, traveling salesman, approximation algorithms, and solver-based LP/MIP modeling.
+Future notebooks can cover transportation and transshipment, branch and bound, cutting planes, matching, scheduling, traveling salesman, approximation algorithms, reinforcement-learning objectives, and solver-based LP/MIP modeling.
