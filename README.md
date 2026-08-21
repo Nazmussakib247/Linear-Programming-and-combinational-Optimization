@@ -11,6 +11,9 @@ This repository is a notebook-based laboratory course for Linear Programming, In
 | `combinatorial_optimization/` | Fractional and 0–1 knapsack, set cover, assignment, TSP, deadline scheduling |
 | `network_optimization/` | BFS, Dijkstra, minimum spanning tree, maximum flow, bipartite matching, topological ordering |
 | `ai_optimization/` | Linear regression, K-means, neural networks, logistic regression, L2 regularization, PCA |
+| `approximation_algorithms/` | Greedy vertex cover, simulated annealing, approximation and heuristic search |
+| `stochastic_optimization/` | Monte Carlo expected cost, uncertainty, robust decision scenarios |
+| `reinforcement_learning/` | Q-learning, gridworld decision-making, epsilon-greedy multi-armed bandits |
 
 ## Profiles
 
